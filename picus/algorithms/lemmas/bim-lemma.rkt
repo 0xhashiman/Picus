@@ -16,7 +16,7 @@
 
 ; recursively apply linear lemma
 (define (apply-lemma ks us p1cnsts range-vec)
-    (printf "  # propagation (aboz lemma): ")
+    (printf "  # propagation (bim lemma): ")
     (define tmp-ks (list->set (set->list ks)))
     (define tmp-us (list->set (set->list us)))
 
